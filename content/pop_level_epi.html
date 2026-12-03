@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-4e31100001af213924b8d59310c7eb0b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-600864cc9fd94fae26ba65a8648bc2d4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-4e31100001af213924b8d59310c7eb0b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-db66f0b5a8f198d55638405571229abd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-59cdd7b0230cc8203996584a984d6556.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-db66f0b5a8f198d55638405571229abd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -377,7 +377,12 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#sir-models" id="toc-sir-models" class="nav-link active" data-scroll-target="#sir-models">SIR Models</a></li>
+  <li><a href="#sir-models" id="toc-sir-models" class="nav-link active" data-scroll-target="#sir-models">SIR Models</a>
+  <ul class="collapse">
+  <li><a href="#bucket-example" id="toc-bucket-example" class="nav-link" data-scroll-target="#bucket-example">Bucket Example</a></li>
+  <li><a href="#odes-of-the-sir-model" id="toc-odes-of-the-sir-model" class="nav-link" data-scroll-target="#odes-of-the-sir-model">ODEs of the SIR model</a></li>
+  <li><a href="#will-an-outbreak-happen" id="toc-will-an-outbreak-happen" class="nav-link" data-scroll-target="#will-an-outbreak-happen">Will an outbreak happen?</a></li>
+  </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/laynajohnson/intro-to-phylogenetics-phylodynamics/edit/main/content/pop_level_epi.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/laynajohnson/intro-to-phylogenetics-phylodynamics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
@@ -406,30 +411,129 @@ window.Quarto = {
 
 <section id="sir-models" class="level2">
 <h2 class="anchored" data-anchor-id="sir-models">SIR Models</h2>
-<p>The primary question we are asking here is this: How does a disease spread in the population? We can translate this process into a mathematical model.</p>
-<p>The main type of model we will focus on is called an <em>SIR</em> model: Susceptible, Infected, Recovered. These are the three compartments, that an individual in the population can be in with regards to a specific disease. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of some disease. Likewise, the mathematical models can become more complex.</p>
-<p>Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.</p>
-<p>We can think about the three compartments of the SIR model as buckets.</p>
+<p>The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.</p>
+<p><br>
+</p>
+<p>The main type of model we will focus on is called an <em>SIR model</em>: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.</p>
+<p>Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.</p>
+<p><br>
+<br>
+</p>
+<section id="bucket-example" class="level3">
+<h3 class="anchored" data-anchor-id="bucket-example">Bucket Example</h3>
+<p>We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be <span class="math inline">\(t\)</span> measured in days. The flow describes how water will “flow” from one bucket down to the next.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/buckets-flow.JPG" class="img-fluid figure-img" style="width:50.0%"></p>
 <figcaption>Compartmental model bucket example.</figcaption>
 </figure>
 </div>
-<p>Difference equations</p>
-<p><span class="math display">\[
-\textcolor{#2042c7}{\text{Bucket A }(t+1)} =\textcolor{#2042c7}{\text{Bucket A }(t)} \textcolor{gray}{- \text{flow } A-B}\\
-\textcolor{#4395a3}{\text{Bucket B }(t+1)} = \textcolor{#4395a3}{\text{Bucket B }(t)} \textcolor{gray}{+ \text{flow } A-B} \textcolor{#db8309}{-\text{flow }B - C}\\
-\textcolor{#8cc9f5}{\text{Bucket C } (t+1)} = \textcolor{#8cc9f5}{\text{Bucket C }(t)} \textcolor{#db8309}{+\text{flow }B - C}
-\]</span></p>
-<p>Next steps:</p>
+<p><br>
+</p>
+<p>We can turn this idea into some “difference equations” that model how the system works. This is a simple (discrete rather than continuous) way to think about the movement of the population, or drops of water in this case, through the buckets or compartments.</p>
+<p>Difference equations:</p>
+<p>$$ <span class="math display">\[\begin{align}
+&amp;\bf(1) \textcolor{#2042c7}{\textbf{ Bucket A }(t+1)} =\textcolor{#2042c7}{\textbf{Bucket A }(t)} \textcolor{gray}{- \textbf{flow A to B }}\\
+
+&amp;\bf(2) \textcolor{#218572}{\textbf{ Bucket B }(t+1)} = \textcolor{#218572}{\textbf{Bucket B }(t)} \textcolor{gray}{+ \textbf{flow A to B}} \textcolor{#db8309}{-\textbf{flow B to C}}\\
+
+&amp;\bf(3) \textcolor{#8cc9f5}{\textbf{ Bucket C } (t+1)} = \textcolor{#8cc9f5}{\textbf{Bucket C }(t)} \textcolor{#db8309}{+\textbf{flow B to C}}
+\end{align}\]</span> $$</p>
+<p>Breaking it down:</p>
 <ul>
-<li>adding in and explaining the ODEs that are a part of the SIR model. They explain how the population moves through the compartments of the SIR model based on the dynamics of the disease</li>
-<li>Conclusion of importance to understanding these models</li>
+<li><p><span class="math inline">\(t\)</span> = starting day</p></li>
+<li><p><span class="math inline">\((t+1)\)</span> = the next day</p></li>
+<li><p><span class="math inline">\(\text{Bucket}(t)\)</span> = drops (population) in the given bucket on start day</p></li>
+<li><p><span class="math inline">\(\text{Bucket}(t+1)\)</span> = drops (population) in the given bucket the next day</p></li>
 </ul>
+<ol type="1">
+<li><p>Bucket A: The population for the next day is based on the population of the starting day for Bucket A, minus the (flow of) population moving from Bucket A to Bucket B.</p></li>
+<li><p>Bucket B: The population for the next day is based on the population of the starting day for Bucket B, plus the (flow of) population moving from Bucket A to Bucket B minus the (flow of) population moving from Bucket B to Bucket C.</p></li>
+<li><p>Bucket C: The population for the next day is based on the population of the starting day for Bucket C, plus the (flow of) population moving from Bucket B to Bucket C.</p></li>
+</ol>
+<p><br>
+</p>
+<p>Now we can rewrite this idea into ODEs, meaning we are now calculating the rate of change for each bucket with respect to time.</p>
+<p>Differential equations:</p>
+<p>$$ <span class="math display">\[\begin{align}
+  &amp;\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
+  
+  &amp;\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
+  
+  &amp;\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
+  \end{align}\]</span> $$</p>
+<p><br>
+<br>
+</p>
+</section>
+<section id="odes-of-the-sir-model" class="level3">
+<h3 class="anchored" data-anchor-id="odes-of-the-sir-model">ODEs of the SIR model</h3>
+<p>Now, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.</p>
+<p>$$ <span class="math display">\[\begin{align}
+&amp;  (1) \frac {dS}{dt} = -(\text{rate out})S \\
+
+&amp; (2) \frac{dI}{dt} = (\text{rate in})S - (\text{rate out})I \\
+
+&amp; (3) \frac {dR}{dt} = (\text{rate in})I
+
+\end{align}\]</span> $$</p>
+<p>Let <span class="math inline">\(\beta = \text{infectiousness}\)</span>, <span class="math inline">\(N = \text{population size} = S + I + R\)</span>, and <span class="math inline">\(\gamma = \text{recovery}\)</span>. Additionally, let <span class="math inline">\(-(\text{rate out})S = (\beta * P(\text{contact with infectious person}))S\)</span>, thus <span class="math inline">\((\text{rate in})S = (\beta * P(\text{contact with infectious person}))S\)</span>. Now we write:</p>
+<p>$$ <span class="math display">\[\begin{align}
+&amp;  (1) \frac {dS}{dt} = -\beta \frac{I}{N}S \\
+
+&amp; (2) \frac{dI}{dt} = \beta \frac{I}{N}S - \gamma I \\
+
+&amp; (3) \frac {dR}{dt} = \gamma I
+
+\end{align}\]</span> $$</p>
+<p>The above represent the final ODEs for our simple SIR model.</p>
+<p><br>
+</p>
+</section>
+<section id="will-an-outbreak-happen" class="level3">
+<h3 class="anchored" data-anchor-id="will-an-outbreak-happen">Will an outbreak happen?</h3>
+<p>In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, <span class="math inline">\(\frac{dI}{dt} &gt; 0\)</span> must be true, thus:</p>
+<p>$$ <span class="math display">\[\begin{align}
+\beta \frac{I}{N}S - \gamma I &amp; &gt; 0 \\
+
+\beta \frac{I}{N}S &amp; &gt; \gamma I \\
+
+\beta &amp; &gt; \gamma
+
+\end{align}\]</span> $$</p>
+<p>Which means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.</p>
+<p><br>
+</p>
+<p>In the motivation section on the home page, we talked a bit about different aspects of understanding COVID-19 with respect to spread in the population. Let’s put some of these things together:</p>
+<ol type="1">
+<li>When someone is infected, how many others are they expected to infect?</li>
+</ol>
+<p>We can calculate <span class="math inline">\(R_0 = \frac{\beta}{\gamma}\)</span>, which is called the basic reproduction number (in a susceptible population).</p>
+<p>Interpretation:</p>
+<ul>
+<li><p><span class="math inline">\(R_0 &gt; 0\)</span> means the disease can cause an outbreak, which we discussed earlier</p></li>
+<li><p><span class="math inline">\(R_0 &lt; 0\)</span> means an outbreak is not likely</p></li>
+<li><p><span class="math inline">\(R_0 = 2\)</span> for example, means on average, one infected individual infects two other individuals</p></li>
+</ul>
+<ol start="2" type="1">
+<li>Does infection create partial immunity, and when can someone become reinfected?</li>
+</ol>
+<p>This kind of question involves a more complex model than SIR, which assumes a recovered person cannot reenter the susceptible group. If you are interested, you can look into SIRS models.</p>
+<ol start="3" type="1">
+<li>What is the incubation period?</li>
+</ol>
+<p>This question also involves a more complicated model: SEIR (Susceptible - Exposed - Infected - Recovered)</p>
+<ol start="4" type="1">
+<li>How do vaccinations disrupt the chain of infection?</li>
+</ol>
+<p>You can calculate the “critical vaccination threshold” by finding what proportion <span class="math inline">\(p\)</span> of individuals should be vaccinated in the population to prevent disease spread.</p>
+<p><br>
+<br>
+</p>
 <p>Source: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

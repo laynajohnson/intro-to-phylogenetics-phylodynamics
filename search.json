@@ -24,88 +24,10 @@
     "href": "index.html#motivation",
     "title": "Introduction to Phylogenetics and Phylodynamics",
     "section": "Motivation",
-    "text": "Motivation\nIn order to understand dynamics of an infectious disease, you have to have some knowledge on how the disease spreads in the human population and how the disease can mutate and evolve over time.\nThink of COVID-19. Epidemiologists must understand how COVID-19 behaves in the population: When someone is infected, how many others are they likely to infect? Does infection create partial immunity, and when can someone become reinfected? What is the incubation period? How do vaccinations disrupt the chain of infection? They also seek to understand mutations of COVID-19: What are the characteristics of mutations like Omicron? How do these mutations come to be and how are they related?",
+    "text": "Motivation\nIn order to understand dynamics of an infectious disease, you have to have some knowledge on how the disease spreads in the human population and how the disease can mutate and evolve over time.\nThink of COVID-19. Epidemiologists must understand how COVID-19 behaves in the population: When someone is infected, how many others are they expected to infect? Does infection create partial immunity, and when can someone become reinfected? What is the incubation period? How do vaccinations disrupt the chain of infection? They also seek to understand mutations of COVID-19: What are the characteristics of mutations like Omicron? How do these mutations come to be and how are they related?",
     "crumbs": [
       "Home"
     ]
-  },
-  {
-    "objectID": "index.html#peer-review-notes",
-    "href": "index.html#peer-review-notes",
-    "title": "Introduction to Phylogenetics and Phylodynamics",
-    "section": "Peer Review Notes:",
-    "text": "Peer Review Notes:\n\nright now each tab has some information then next steps at the bottom\nfor this tab, the last thing I will do is briefly mention a foundational paper on the importance of understanding the interplay between population-level epi models (human population spread) and evolution of the disease pathogen (Unifying the Epidemiological and Evolutionary Dynamics of Pathogens)",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "content/glossary.html",
-    "href": "content/glossary.html",
-    "title": "Glossary of Terms",
-    "section": "",
-    "text": "The following are terms and definitions found throughout the tutorial:\n\nSIR model: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process.\n\nImagine there are more important definitions here, this is just an idea of what it will look like",
-    "crumbs": [
-      "Glossary"
-    ]
-  },
-  {
-    "objectID": "content/phylodynamics.html",
-    "href": "content/phylodynamics.html",
-    "title": "Phylodynamics",
-    "section": "",
-    "text": "Another very rough draft:\nThis section will connect the SIR models and tree shapes into the framework of phylodynamics. Explains how the evolution of a pathogen relates to its transmission\nBasic phylodynamics definition: the interdisciplinary study of how epidemiological, immunological, and evolutionary processes interact to shape the genetic trees (phylogenies) of pathogens over time and space (Wikipedia)\n\nCombines rapid pathogen evolution (mutations happening over days or months) with host population dynamics (spread, immunity, and behavior) (ScienceDirect.com)",
-    "crumbs": [
-      "Phylodynamics"
-    ]
-  },
-  {
-    "objectID": "content/pop_level_epi.html",
-    "href": "content/pop_level_epi.html",
-    "title": "Population-Level Epidemiologic Models",
-    "section": "",
-    "text": "The primary question we are asking here is this: How does a disease spread in the population? We can translate this process into a mathematical model.\nThe main type of model we will focus on is called an SIR model: Susceptible, Infected, Recovered. These are the three compartments, that an individual in the population can be in with regards to a specific disease. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of some disease. Likewise, the mathematical models can become more complex.\nEach compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.\nWe can think about the three compartments of the SIR model as buckets.\n\n\n\nCompartmental model bucket example.\n\n\nDifference equations\n\\[\n\\textcolor{#2042c7}{\\text{Bucket A }(t+1)} =\\textcolor{#2042c7}{\\text{Bucket A }(t)} \\textcolor{gray}{- \\text{flow } A-B}\\\\\n\\textcolor{#4395a3}{\\text{Bucket B }(t+1)} = \\textcolor{#4395a3}{\\text{Bucket B }(t)} \\textcolor{gray}{+ \\text{flow } A-B} \\textcolor{#db8309}{-\\text{flow }B - C}\\\\\n\\textcolor{#8cc9f5}{\\text{Bucket C } (t+1)} = \\textcolor{#8cc9f5}{\\text{Bucket C }(t)} \\textcolor{#db8309}{+\\text{flow }B - C}\n\\]\nNext steps:\n\nadding in and explaining the ODEs that are a part of the SIR model. They explain how the population moves through the compartments of the SIR model based on the dynamics of the disease\nConclusion of importance to understanding these models\n\nSource: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler",
-    "crumbs": [
-      "Epidemiological Models"
-    ]
-  },
-  {
-    "objectID": "content/pop_level_epi.html#sir-models",
-    "href": "content/pop_level_epi.html#sir-models",
-    "title": "Population-Level Epidemiologic Models",
-    "section": "",
-    "text": "The primary question we are asking here is this: How does a disease spread in the population? We can translate this process into a mathematical model.\nThe main type of model we will focus on is called an SIR model: Susceptible, Infected, Recovered. These are the three compartments, that an individual in the population can be in with regards to a specific disease. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of some disease. Likewise, the mathematical models can become more complex.\nEach compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.\nWe can think about the three compartments of the SIR model as buckets.\n\n\n\nCompartmental model bucket example.\n\n\nDifference equations\n\\[\n\\textcolor{#2042c7}{\\text{Bucket A }(t+1)} =\\textcolor{#2042c7}{\\text{Bucket A }(t)} \\textcolor{gray}{- \\text{flow } A-B}\\\\\n\\textcolor{#4395a3}{\\text{Bucket B }(t+1)} = \\textcolor{#4395a3}{\\text{Bucket B }(t)} \\textcolor{gray}{+ \\text{flow } A-B} \\textcolor{#db8309}{-\\text{flow }B - C}\\\\\n\\textcolor{#8cc9f5}{\\text{Bucket C } (t+1)} = \\textcolor{#8cc9f5}{\\text{Bucket C }(t)} \\textcolor{#db8309}{+\\text{flow }B - C}\n\\]\nNext steps:\n\nadding in and explaining the ODEs that are a part of the SIR model. They explain how the population moves through the compartments of the SIR model based on the dynamics of the disease\nConclusion of importance to understanding these models\n\nSource: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler",
-    "crumbs": [
-      "Epidemiological Models"
-    ]
-  },
-  {
-    "objectID": "quarto-workflows/browser.html",
-    "href": "quarto-workflows/browser.html",
-    "title": "From the Browser",
-    "section": "",
-    "text": "A workflow from the browser if good for getting started (since you do not need to install additional software) and for making small contributions, but is definitely limited. Once you feel comfortable here, you can move to a different setup.\nHere’s an example of editing content on an existing page."
-  },
-  {
-    "objectID": "quarto-workflows/browser.html#edit-content-on-an-existing-page",
-    "href": "quarto-workflows/browser.html#edit-content-on-an-existing-page",
-    "title": "From the Browser",
-    "section": "Edit content on an existing page",
-    "text": "Edit content on an existing page\nLet’s change the date on the home page of this website.\nIn your repository, navigate to index.md. Then, click the pencil icon in the top right to edit directly.\n\n\n\n\n\nWe are now in the “Edit file” tab of the editor, where we can make modifications. Let’s change the date to today’s date. Click the “Preview” tab to see your changes. You can even check the “Show diff” box on the right side to see the changes you’ve made.\n\n\n\n\n\nWhile you’re here, see if there are additional changes to the text you’d like to make. Maybe changing the title or author at the top, or for the main text on the home page of the website.\nOur index.md file is written in Markdown, which enables you to make simple text formatting. As you go back and forth from “Edit file” to “Preview”, notice the patterns of how the Markdown text looks when it is as source (“Edit file”) and when it is formatted (“Preview”). For example, in Markdown, you can make text as a header with # symbols, bold or italic with * symbols, and hyperlinks with [](). Notice that spacing is important: for example, there are carriage returns (when you hit the “return” key) before any bullet points. You can learn the short list of Markdown rules here: https://quarto.org/docs/authoring/markdown-basics."
-  },
-  {
-    "objectID": "quarto-workflows/browser.html#commit-and-publish",
-    "href": "quarto-workflows/browser.html#commit-and-publish",
-    "title": "From the Browser",
-    "section": "Commit and publish",
-    "text": "Commit and publish\nCommit your changes by scrolling to the bottom of the page and writing a commit message - a note to yourself and others about what changes you made. Write your commit message and then click the green “Commit changes” button.\n\n\n\n\n\nNow, click back to the main page of your GitHub repository. You should see the orange dot confirming your website is published. You’ll have to wait for the GitHub Action to tell quarto to build your site for you to see the update, but it will be there!"
-  },
-  {
-    "objectID": "quarto-workflows/browser.html#limitations",
-    "href": "quarto-workflows/browser.html#limitations",
-    "title": "From the Browser",
-    "section": "Limitations",
-    "text": "Limitations\nWhile awesome that we can edit using GitHub directly from the browser, there are obvious limitations. One is that to see your edits show up in your book, you have to publish using the GitHub Action. This is slow. Another limitation is that we can only work on one file at a time and commit them each separately, which also is slow. Using additional software can make things much better, as we explore in subsequent chapters."
   },
   {
     "objectID": "quarto-workflows/index.html",
@@ -199,6 +121,96 @@
     "text": "Troubleshooting\nIf you have trouble rendering your website after for example changing the extenstion of a file from .md to .qmd, refreshing your RStudio often helps. Do this by clicking the project name at the upper right of the RStudio window (in this case, quarto-website-tutorial), and underneath the “close project” section, click the same name of your project: quarto-website-tutorial. This will relaunch your whole project afresh."
   },
   {
+    "objectID": "content/mini_analysis.html",
+    "href": "content/mini_analysis.html",
+    "title": "Mini Analysis",
+    "section": "",
+    "text": "In this section, we will see how some of the ideas we learned in earlier sections can look in data analysis. Feel free to follow along with the code using R on your own machine.",
+    "crumbs": [
+      "Mini Analysis"
+    ]
+  },
+  {
+    "objectID": "content/mini_analysis.html#epidemiological-model-sir",
+    "href": "content/mini_analysis.html#epidemiological-model-sir",
+    "title": "Mini Analysis",
+    "section": "Epidemiological Model : SIR",
+    "text": "Epidemiological Model : SIR\nTo start, we can set up an example of what an SIR model might look like in the population and change around parameters to see what happens.\nCredit for this tutorial goes to the MIDAS-CCDD Outreach Conference on March 4th 2024, adapted from material from Professor Mathew Kiang and Dr. Stephen Kissler.\n\nPreliminaries\n\n# Install deSolve package (will only need to be done once)\ninstall.packages(\"deSolve\", dep = TRUE)\n\n\nlibrary(deSolve)\n\nThe deSolve package will help us with the math behind the SIR model example.\n\n\nSetting up the SIR model\n\ndt &lt;- seq(from = 1 , to= 365 , by= 1)\n\nfor the draft version I will leave the SIR model example like this for now.\nFurther potential sections:\n\nbuilding and dating a tree, and interpreting growth rate",
+    "crumbs": [
+      "Mini Analysis"
+    ]
+  },
+  {
+    "objectID": "content/evol_trees.html",
+    "href": "content/evol_trees.html",
+    "title": "Evolutionary Trees (phylogenetics)",
+    "section": "",
+    "text": "text\n\n\n“Phylogenetic trees are the most direct representation of the principle of common ancestry – the very core of evolutionary theory – and thus they must find a more prominent place in the general public’s understanding of evolution”\n\nBaum et al.\n\n\n\n\nTree example from my own notes.\n\n\nAlso to be explained:\nEpidemiological Interpretation of Trees: branching patterns, length of branches, how trees reflect things like transmission dynamics and growth rate. Pathogen mutations. Importance of the topic\nUnderstanding Evolutionary Trees, T. Ryan Gregory",
+    "crumbs": [
+      "Evolutionary Trees"
+    ]
+  },
+  {
+    "objectID": "content/evol_trees.html#what-is-phylogenetics",
+    "href": "content/evol_trees.html#what-is-phylogenetics",
+    "title": "Evolutionary Trees (phylogenetics)",
+    "section": "",
+    "text": "text\n\n\n“Phylogenetic trees are the most direct representation of the principle of common ancestry – the very core of evolutionary theory – and thus they must find a more prominent place in the general public’s understanding of evolution”\n\nBaum et al.\n\n\n\n\nTree example from my own notes.\n\n\nAlso to be explained:\nEpidemiological Interpretation of Trees: branching patterns, length of branches, how trees reflect things like transmission dynamics and growth rate. Pathogen mutations. Importance of the topic\nUnderstanding Evolutionary Trees, T. Ryan Gregory",
+    "crumbs": [
+      "Evolutionary Trees"
+    ]
+  },
+  {
+    "objectID": "content/conclusion.html",
+    "href": "content/conclusion.html",
+    "title": "Conclusion",
+    "section": "",
+    "text": "This section will reiterate the importance of understanding pathogen evolution and population dynamics of a disease in order to understand what phylodynamics/phylogenetics are and why useful to epidemiologists.",
+    "crumbs": [
+      "Conclusion"
+    ]
+  },
+  {
+    "objectID": "content/glossary.html",
+    "href": "content/glossary.html",
+    "title": "Glossary of Terms",
+    "section": "",
+    "text": "The following are terms and definitions found throughout the tutorial:\n\nSIR model: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process (differential equations).\n\nCompartmental model: A kind of model where subjects or individuals exist in one compartment at a time and move between them by differential equations.\n\nOrdinary Differential Equations (ODEs):\nRoot: The “start” of an evolutionary tree (or a subset of an evolutionary tree)\nBranch: Indicates related species/strains\nInternal Nodes: “inferred lineage splitting”, they represent common ancestors\nSister taxa: nodes that have a common ancestor that is not shared by other species\nTerminal Nodes: these are individual species or strains, represent the most modern species/strain. Also called “tips”\nOutgroup: the species/strain that is the most distantly related to the rest of those in the sample. These are necessary to “root” the evolutionary tree\nBasal Lineage: this is what you call the branch that leads to the outgroup\n\nImagine there are more important definitions here, this is just an idea of what it will look like",
+    "crumbs": [
+      "Glossary"
+    ]
+  },
+  {
+    "objectID": "content/pop_level_epi.html",
+    "href": "content/pop_level_epi.html",
+    "title": "Population-Level Epidemiologic Models",
+    "section": "",
+    "text": "The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.\n\n\nThe main type of model we will focus on is called an SIR model: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.\nEach compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.\n\n\n\n\n\nWe can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be \\(t\\) measured in days. The flow describes how water will “flow” from one bucket down to the next.\n\n\n\nCompartmental model bucket example.\n\n\n\n\nWe can turn this idea into some “difference equations” that model how the system works. This is a simple (discrete rather than continuous) way to think about the movement of the population, or drops of water in this case, through the buckets or compartments.\nDifference equations:\n$$ \\[\\begin{align}\n&\\bf(1) \\textcolor{#2042c7}{\\textbf{ Bucket A }(t+1)} =\\textcolor{#2042c7}{\\textbf{Bucket A }(t)} \\textcolor{gray}{- \\textbf{flow A to B }}\\\\\n\n&\\bf(2) \\textcolor{#218572}{\\textbf{ Bucket B }(t+1)} = \\textcolor{#218572}{\\textbf{Bucket B }(t)} \\textcolor{gray}{+ \\textbf{flow A to B}} \\textcolor{#db8309}{-\\textbf{flow B to C}}\\\\\n\n&\\bf(3) \\textcolor{#8cc9f5}{\\textbf{ Bucket C } (t+1)} = \\textcolor{#8cc9f5}{\\textbf{Bucket C }(t)} \\textcolor{#db8309}{+\\textbf{flow B to C}}\n\\end{align}\\] $$\nBreaking it down:\n\n\\(t\\) = starting day\n\\((t+1)\\) = the next day\n\\(\\text{Bucket}(t)\\) = drops (population) in the given bucket on start day\n\\(\\text{Bucket}(t+1)\\) = drops (population) in the given bucket the next day\n\n\nBucket A: The population for the next day is based on the population of the starting day for Bucket A, minus the (flow of) population moving from Bucket A to Bucket B.\nBucket B: The population for the next day is based on the population of the starting day for Bucket B, plus the (flow of) population moving from Bucket A to Bucket B minus the (flow of) population moving from Bucket B to Bucket C.\nBucket C: The population for the next day is based on the population of the starting day for Bucket C, plus the (flow of) population moving from Bucket B to Bucket C.\n\n\n\nNow we can rewrite this idea into ODEs, meaning we are now calculating the rate of change for each bucket with respect to time.\nDifferential equations:\n$$ \\[\\begin{align}\n  &\\bf (1) \\color{#2042c7} \\frac{dA}{dt} = \\color{gray} -a \\color{#2042c7}A\\\\\n  \n  &\\bf (2) \\color{#218572}\\frac{dB}{dt} = \\color{gray} a \\color{#2042c7}A - \\color{#db8309} b \\color{#218572} B\\\\\n  \n  &\\bf (3) \\color{#8cc9f5}\\frac{dC}{dt} = \\color{#db8309} b \\color{#218572} B\n  \\end{align}\\] $$\n\n\n\n\n\n\nNow, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.\n$$ \\[\\begin{align}\n&  (1) \\frac {dS}{dt} = -(\\text{rate out})S \\\\\n\n& (2) \\frac{dI}{dt} = (\\text{rate in})S - (\\text{rate out})I \\\\\n\n& (3) \\frac {dR}{dt} = (\\text{rate in})I\n\n\\end{align}\\] $$\nLet \\(\\beta = \\text{infectiousness}\\), \\(N = \\text{population size} = S + I + R\\), and \\(\\gamma = \\text{recovery}\\). Additionally, let \\(-(\\text{rate out})S = (\\beta * P(\\text{contact with infectious person}))S\\), thus \\((\\text{rate in})S = (\\beta * P(\\text{contact with infectious person}))S\\). Now we write:\n$$ \\[\\begin{align}\n&  (1) \\frac {dS}{dt} = -\\beta \\frac{I}{N}S \\\\\n\n& (2) \\frac{dI}{dt} = \\beta \\frac{I}{N}S - \\gamma I \\\\\n\n& (3) \\frac {dR}{dt} = \\gamma I\n\n\\end{align}\\] $$\nThe above represent the final ODEs for our simple SIR model.\n\n\n\n\n\nIn order for an outbreak to occur, the number of infected individuals must increase over time. Thus, \\(\\frac{dI}{dt} &gt; 0\\) must be true, thus:\n$$ \\[\\begin{align}\n\\beta \\frac{I}{N}S - \\gamma I & &gt; 0 \\\\\n\n\\beta \\frac{I}{N}S & &gt; \\gamma I \\\\\n\n\\beta & &gt; \\gamma\n\n\\end{align}\\] $$\nWhich means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.\n\n\nIn the motivation section on the home page, we talked a bit about different aspects of understanding COVID-19 with respect to spread in the population. Let’s put some of these things together:\n\nWhen someone is infected, how many others are they expected to infect?\n\nWe can calculate \\(R_0 = \\frac{\\beta}{\\gamma}\\), which is called the basic reproduction number (in a susceptible population).\nInterpretation:\n\n\\(R_0 &gt; 0\\) means the disease can cause an outbreak, which we discussed earlier\n\\(R_0 &lt; 0\\) means an outbreak is not likely\n\\(R_0 = 2\\) for example, means on average, one infected individual infects two other individuals\n\n\nDoes infection create partial immunity, and when can someone become reinfected?\n\nThis kind of question involves a more complex model than SIR, which assumes a recovered person cannot reenter the susceptible group. If you are interested, you can look into SIRS models.\n\nWhat is the incubation period?\n\nThis question also involves a more complicated model: SEIR (Susceptible - Exposed - Infected - Recovered)\n\nHow do vaccinations disrupt the chain of infection?\n\nYou can calculate the “critical vaccination threshold” by finding what proportion \\(p\\) of individuals should be vaccinated in the population to prevent disease spread.\n\n\n\nSource: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler",
+    "crumbs": [
+      "Epidemiological Models"
+    ]
+  },
+  {
+    "objectID": "content/pop_level_epi.html#sir-models",
+    "href": "content/pop_level_epi.html#sir-models",
+    "title": "Population-Level Epidemiologic Models",
+    "section": "",
+    "text": "The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.\n\n\nThe main type of model we will focus on is called an SIR model: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.\nEach compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.\n\n\n\n\n\nWe can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be \\(t\\) measured in days. The flow describes how water will “flow” from one bucket down to the next.\n\n\n\nCompartmental model bucket example.\n\n\n\n\nWe can turn this idea into some “difference equations” that model how the system works. This is a simple (discrete rather than continuous) way to think about the movement of the population, or drops of water in this case, through the buckets or compartments.\nDifference equations:\n$$ \\[\\begin{align}\n&\\bf(1) \\textcolor{#2042c7}{\\textbf{ Bucket A }(t+1)} =\\textcolor{#2042c7}{\\textbf{Bucket A }(t)} \\textcolor{gray}{- \\textbf{flow A to B }}\\\\\n\n&\\bf(2) \\textcolor{#218572}{\\textbf{ Bucket B }(t+1)} = \\textcolor{#218572}{\\textbf{Bucket B }(t)} \\textcolor{gray}{+ \\textbf{flow A to B}} \\textcolor{#db8309}{-\\textbf{flow B to C}}\\\\\n\n&\\bf(3) \\textcolor{#8cc9f5}{\\textbf{ Bucket C } (t+1)} = \\textcolor{#8cc9f5}{\\textbf{Bucket C }(t)} \\textcolor{#db8309}{+\\textbf{flow B to C}}\n\\end{align}\\] $$\nBreaking it down:\n\n\\(t\\) = starting day\n\\((t+1)\\) = the next day\n\\(\\text{Bucket}(t)\\) = drops (population) in the given bucket on start day\n\\(\\text{Bucket}(t+1)\\) = drops (population) in the given bucket the next day\n\n\nBucket A: The population for the next day is based on the population of the starting day for Bucket A, minus the (flow of) population moving from Bucket A to Bucket B.\nBucket B: The population for the next day is based on the population of the starting day for Bucket B, plus the (flow of) population moving from Bucket A to Bucket B minus the (flow of) population moving from Bucket B to Bucket C.\nBucket C: The population for the next day is based on the population of the starting day for Bucket C, plus the (flow of) population moving from Bucket B to Bucket C.\n\n\n\nNow we can rewrite this idea into ODEs, meaning we are now calculating the rate of change for each bucket with respect to time.\nDifferential equations:\n$$ \\[\\begin{align}\n  &\\bf (1) \\color{#2042c7} \\frac{dA}{dt} = \\color{gray} -a \\color{#2042c7}A\\\\\n  \n  &\\bf (2) \\color{#218572}\\frac{dB}{dt} = \\color{gray} a \\color{#2042c7}A - \\color{#db8309} b \\color{#218572} B\\\\\n  \n  &\\bf (3) \\color{#8cc9f5}\\frac{dC}{dt} = \\color{#db8309} b \\color{#218572} B\n  \\end{align}\\] $$\n\n\n\n\n\n\nNow, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.\n$$ \\[\\begin{align}\n&  (1) \\frac {dS}{dt} = -(\\text{rate out})S \\\\\n\n& (2) \\frac{dI}{dt} = (\\text{rate in})S - (\\text{rate out})I \\\\\n\n& (3) \\frac {dR}{dt} = (\\text{rate in})I\n\n\\end{align}\\] $$\nLet \\(\\beta = \\text{infectiousness}\\), \\(N = \\text{population size} = S + I + R\\), and \\(\\gamma = \\text{recovery}\\). Additionally, let \\(-(\\text{rate out})S = (\\beta * P(\\text{contact with infectious person}))S\\), thus \\((\\text{rate in})S = (\\beta * P(\\text{contact with infectious person}))S\\). Now we write:\n$$ \\[\\begin{align}\n&  (1) \\frac {dS}{dt} = -\\beta \\frac{I}{N}S \\\\\n\n& (2) \\frac{dI}{dt} = \\beta \\frac{I}{N}S - \\gamma I \\\\\n\n& (3) \\frac {dR}{dt} = \\gamma I\n\n\\end{align}\\] $$\nThe above represent the final ODEs for our simple SIR model.\n\n\n\n\n\nIn order for an outbreak to occur, the number of infected individuals must increase over time. Thus, \\(\\frac{dI}{dt} &gt; 0\\) must be true, thus:\n$$ \\[\\begin{align}\n\\beta \\frac{I}{N}S - \\gamma I & &gt; 0 \\\\\n\n\\beta \\frac{I}{N}S & &gt; \\gamma I \\\\\n\n\\beta & &gt; \\gamma\n\n\\end{align}\\] $$\nWhich means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.\n\n\nIn the motivation section on the home page, we talked a bit about different aspects of understanding COVID-19 with respect to spread in the population. Let’s put some of these things together:\n\nWhen someone is infected, how many others are they expected to infect?\n\nWe can calculate \\(R_0 = \\frac{\\beta}{\\gamma}\\), which is called the basic reproduction number (in a susceptible population).\nInterpretation:\n\n\\(R_0 &gt; 0\\) means the disease can cause an outbreak, which we discussed earlier\n\\(R_0 &lt; 0\\) means an outbreak is not likely\n\\(R_0 = 2\\) for example, means on average, one infected individual infects two other individuals\n\n\nDoes infection create partial immunity, and when can someone become reinfected?\n\nThis kind of question involves a more complex model than SIR, which assumes a recovered person cannot reenter the susceptible group. If you are interested, you can look into SIRS models.\n\nWhat is the incubation period?\n\nThis question also involves a more complicated model: SEIR (Susceptible - Exposed - Infected - Recovered)\n\nHow do vaccinations disrupt the chain of infection?\n\nYou can calculate the “critical vaccination threshold” by finding what proportion \\(p\\) of individuals should be vaccinated in the population to prevent disease spread.\n\n\n\nSource: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler",
+    "crumbs": [
+      "Epidemiological Models"
+    ]
+  },
+  {
+    "objectID": "content/phylodynamics.html",
+    "href": "content/phylodynamics.html",
+    "title": "Phylodynamics",
+    "section": "",
+    "text": "Another very rough draft:\nThis section will connect the SIR models and tree shapes into the framework of phylodynamics. Explains how the evolution of a pathogen relates to its transmission\nBasic phylodynamics definition: the interdisciplinary study of how epidemiological, immunological, and evolutionary processes interact to shape the genetic trees (phylogenies) of pathogens over time and space (Wikipedia)\n\nCombines rapid pathogen evolution (mutations happening over days or months) with host population dynamics (spread, immunity, and behavior) (ScienceDirect.com)",
+    "crumbs": [
+      "Phylodynamics"
+    ]
+  },
+  {
     "objectID": "quarto-workflows/jupyter.html",
     "href": "quarto-workflows/jupyter.html",
     "title": "From Jupyter",
@@ -262,43 +274,31 @@
     "text": "Troubleshooting\n\nMy changes don’t show up in preview\nMake sure you’ve saved your file! There might be a slight delay depending on your JupyterHub/Lab setup.\n\n\nQuarto render hangs / does not complete\nCheck the specific notebook, are there any `—` throughout to denote line breaks rather than yaml? They might be causing the issue; consider deleting those.\nAlso check how long the first raw cell is. Are there level-1 headers (#)? Try removing them."
   },
   {
-    "objectID": "content/conclusion.html",
-    "href": "content/conclusion.html",
-    "title": "Conclusion",
+    "objectID": "quarto-workflows/browser.html",
+    "href": "quarto-workflows/browser.html",
+    "title": "From the Browser",
     "section": "",
-    "text": "This section will reiterate the importance of understanding pathogen evolution and population dynamics of a disease in order to understand what phylodynamics/phylogenetics are and why useful to epidemiologists.",
-    "crumbs": [
-      "Conclusion"
-    ]
+    "text": "A workflow from the browser if good for getting started (since you do not need to install additional software) and for making small contributions, but is definitely limited. Once you feel comfortable here, you can move to a different setup.\nHere’s an example of editing content on an existing page."
   },
   {
-    "objectID": "content/mini_analysis.html",
-    "href": "content/mini_analysis.html",
-    "title": "Mini Analysis",
-    "section": "",
-    "text": "In this section, we will see how some of the ideas we learned in earlier sections can look in data analysis. Feel free to follow along with the code using R on your own machine.",
-    "crumbs": [
-      "Mini Analysis"
-    ]
+    "objectID": "quarto-workflows/browser.html#edit-content-on-an-existing-page",
+    "href": "quarto-workflows/browser.html#edit-content-on-an-existing-page",
+    "title": "From the Browser",
+    "section": "Edit content on an existing page",
+    "text": "Edit content on an existing page\nLet’s change the date on the home page of this website.\nIn your repository, navigate to index.md. Then, click the pencil icon in the top right to edit directly.\n\n\n\n\n\nWe are now in the “Edit file” tab of the editor, where we can make modifications. Let’s change the date to today’s date. Click the “Preview” tab to see your changes. You can even check the “Show diff” box on the right side to see the changes you’ve made.\n\n\n\n\n\nWhile you’re here, see if there are additional changes to the text you’d like to make. Maybe changing the title or author at the top, or for the main text on the home page of the website.\nOur index.md file is written in Markdown, which enables you to make simple text formatting. As you go back and forth from “Edit file” to “Preview”, notice the patterns of how the Markdown text looks when it is as source (“Edit file”) and when it is formatted (“Preview”). For example, in Markdown, you can make text as a header with # symbols, bold or italic with * symbols, and hyperlinks with [](). Notice that spacing is important: for example, there are carriage returns (when you hit the “return” key) before any bullet points. You can learn the short list of Markdown rules here: https://quarto.org/docs/authoring/markdown-basics."
   },
   {
-    "objectID": "content/mini_analysis.html#epidemiological-model-sir",
-    "href": "content/mini_analysis.html#epidemiological-model-sir",
-    "title": "Mini Analysis",
-    "section": "Epidemiological Model : SIR",
-    "text": "Epidemiological Model : SIR\nTo start, we can set up an example of what an SIR model might look like in the population and change around parameters to see what happens.\nCredit for this tutorial goes to the MIDAS-CCDD Outreach Conference on March 4th 2024, adapted from material from Professor Mathew Kiang and Dr.Stephen Kissler.\n\nPreliminaries\n\n# Install deSolve package (will only need to be done once)\ninstall.packages(\"deSolve\", dep = TRUE)\n\n\nlibrary(deSolve)\n\nThe deSolve package will help us with the math behind the SIR model example.\n\n\nSetting up the SIR model\n\ndt &lt;- seq(from = 1 , to= 365 , by= 1)\n\nfor the draft version I will leave the SIR model example like this for now.\nFurther potential sections:\n\nbuilding and dating a tree, and interpreting growth rate",
-    "crumbs": [
-      "Mini Analysis"
-    ]
+    "objectID": "quarto-workflows/browser.html#commit-and-publish",
+    "href": "quarto-workflows/browser.html#commit-and-publish",
+    "title": "From the Browser",
+    "section": "Commit and publish",
+    "text": "Commit and publish\nCommit your changes by scrolling to the bottom of the page and writing a commit message - a note to yourself and others about what changes you made. Write your commit message and then click the green “Commit changes” button.\n\n\n\n\n\nNow, click back to the main page of your GitHub repository. You should see the orange dot confirming your website is published. You’ll have to wait for the GitHub Action to tell quarto to build your site for you to see the update, but it will be there!"
   },
   {
-    "objectID": "content/evol_trees.html",
-    "href": "content/evol_trees.html",
-    "title": "Evolutionary Trees (phylogenetics)",
-    "section": "",
-    "text": "Very rough draft of this section:\nBasic phylogenetics definition: the scientific study of the evolutionary history and relationships among individuals, groups of organisms (taxa), or genes (wikipedia). In this case we are focused on the genes of pathogens\nan introduction to phylogenetic trees. Explains how trees are built and what each part of the tree means. Terms like root, internal nodes, terminal nodes (“tips”), branches, outgroup, etc. will be defined. Below is an example of explanations from my own notes.\n\n\n\nTree example from my own notes.\n\n\nAlso to be explained:\nEpidemiological Interpretation of Trees: branching patterns, length of branches, how trees reflect things like transmission dynamics and growth rate. Pathogen mutations. Importance of the topic",
-    "crumbs": [
-      "Evolutionary Trees"
-    ]
+    "objectID": "quarto-workflows/browser.html#limitations",
+    "href": "quarto-workflows/browser.html#limitations",
+    "title": "From the Browser",
+    "section": "Limitations",
+    "text": "Limitations\nWhile awesome that we can edit using GitHub directly from the browser, there are obvious limitations. One is that to see your edits show up in your book, you have to publish using the GitHub Action. This is slow. Another limitation is that we can only work on one file at a time and commit them each separately, which also is slow. Using additional software can make things much better, as we explore in subsequent chapters."
   }
 ]
