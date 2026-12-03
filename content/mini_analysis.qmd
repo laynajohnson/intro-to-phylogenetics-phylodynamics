@@ -9,7 +9,7 @@ In this section, we will see how some of the ideas we learned in earlier section
 
 To start, we can set up an example of what an SIR model might look like in the population and change around parameters to see what happens.
 
-Credit for this tutorial goes to the MIDAS-CCDD Outreach Conference on March 4th 2024, adapted from material from Professor Mathew Kiang and Dr.Stephen Kissler.
+Credit for this tutorial goes to the MIDAS-CCDD Outreach Conference on March 4th 2024, adapted from material from Professor Mathew Kiang and Dr. Stephen Kissler.
 
 ### Preliminaries
 

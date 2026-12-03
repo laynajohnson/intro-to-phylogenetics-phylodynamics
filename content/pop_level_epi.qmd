@@ -5,28 +5,159 @@ format: html
 
 ## SIR Models
 
-The primary question we are asking here is this: How does a disease spread in the population? We can translate this process into a mathematical model.
+The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.
 
-The main type of model we will focus on is called an *SIR* model: Susceptible, Infected, Recovered. These are the three compartments, that an individual in the population can be in with regards to a specific disease. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of some disease. Likewise, the mathematical models can become more complex.
+\
 
-Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.
+The main type of model we will focus on is called an *SIR model*: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.
 
-We can think about the three compartments of the SIR model as buckets. 
+Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.
+
+\
+\
+
+### Bucket Example
+
+We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be $t$ measured in days. The flow describes how water will "flow" from one bucket down to the next.
 
 ![Compartmental model bucket example.](figures/buckets-flow.JPG){width=50%}
 
-Difference equations
+\
+
+We can turn this idea into some "difference equations" that model how the system works. This is a simple (discrete rather than continuous) way to think about the movement of the population, or drops of water in this case, through the buckets or compartments.
+
+Difference equations:
+
 
 $$
-\textcolor{#2042c7}{\text{Bucket A }(t+1)} =\textcolor{#2042c7}{\text{Bucket A }(t)} \textcolor{gray}{- \text{flow } A-B}\\
-\textcolor{#4395a3}{\text{Bucket B }(t+1)} = \textcolor{#4395a3}{\text{Bucket B }(t)} \textcolor{gray}{+ \text{flow } A-B} \textcolor{#db8309}{-\text{flow }B - C}\\
-\textcolor{#8cc9f5}{\text{Bucket C } (t+1)} = \textcolor{#8cc9f5}{\text{Bucket C }(t)} \textcolor{#db8309}{+\text{flow }B - C}
+\begin{align}
+&\bf(1) \textcolor{#2042c7}{\textbf{ Bucket A }(t+1)} =\textcolor{#2042c7}{\textbf{Bucket A }(t)} \textcolor{gray}{- \textbf{flow A to B }}\\
+
+&\bf(2) \textcolor{#218572}{\textbf{ Bucket B }(t+1)} = \textcolor{#218572}{\textbf{Bucket B }(t)} \textcolor{gray}{+ \textbf{flow A to B}} \textcolor{#db8309}{-\textbf{flow B to C}}\\
+
+&\bf(3) \textcolor{#8cc9f5}{\textbf{ Bucket C } (t+1)} = \textcolor{#8cc9f5}{\textbf{Bucket C }(t)} \textcolor{#db8309}{+\textbf{flow B to C}}
+\end{align}
 $$
 
-Next steps:
+Breaking it down:
 
-- adding in and explaining the ODEs that are a part of the SIR model. They explain how the population moves through the compartments of the SIR model based on the dynamics of the disease
-- Conclusion of importance to understanding these models
+- $t$ = starting day
+
+- $(t+1)$ = the next day
+
+- $\text{Bucket}(t)$ = drops (population) in the given bucket on start day
+
+- $\text{Bucket}(t+1)$ = drops (population) in the given bucket the next day
+
+(1) Bucket A: The population for the next day is based on the population of the starting day for Bucket A, minus the (flow of) population moving from Bucket A to Bucket B.
+
+(2) Bucket B: The population for the next day is based on the population of the starting day for Bucket B, plus the (flow of) population moving from Bucket A to Bucket B minus the (flow of) population moving from Bucket B to Bucket C.
+
+(3) Bucket C: The population for the next day is based on the population of the starting day for Bucket C, plus the (flow of) population moving from Bucket B to Bucket C.
+
+\
+
+Now we can rewrite this idea into ODEs, meaning we are now calculating the rate of change for each bucket with respect to time.
+
+
+Differential equations:
+
+
+$$
+  \begin{align}
+  &\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
+  
+  &\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
+  
+  &\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
+  \end{align}
+$$
+
+\
+\
+
+### ODEs of the SIR model
+
+Now, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.
+
+
+$$
+\begin{align}
+&  (1) \frac {dS}{dt} = -(\text{rate out})S \\
+
+& (2) \frac{dI}{dt} = (\text{rate in})S - (\text{rate out})I \\
+
+& (3) \frac {dR}{dt} = (\text{rate in})I
+
+\end{align}
+$$
+
+Let $\beta = \text{infectiousness}$, $N = \text{population size} = S + I + R$, and $\gamma = \text{recovery}$. Additionally, let $-(\text{rate out})S = (\beta * P(\text{contact with infectious person}))S$, thus $(\text{rate in})S = (\beta * P(\text{contact with infectious person}))S$. Now we write:
+
+$$
+\begin{align}
+&  (1) \frac {dS}{dt} = -\beta \frac{I}{N}S \\
+
+& (2) \frac{dI}{dt} = \beta \frac{I}{N}S - \gamma I \\
+
+& (3) \frac {dR}{dt} = \gamma I
+
+\end{align}
+$$
+
+The above represent the final ODEs for our simple SIR model. 
+
+\
+
+### Will an outbreak happen?
+
+In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, $\frac{dI}{dt} > 0$ must be true, thus:
+
+$$
+\begin{align}
+\beta \frac{I}{N}S - \gamma I & > 0 \\
+
+\beta \frac{I}{N}S & > \gamma I \\
+
+\beta & > \gamma
+
+\end{align}
+$$
+
+Which means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.
+
+
+
+\
+
+In the motivation section on the home page, we talked a bit about different aspects of understanding COVID-19 with respect to spread in the population. Let's put some of these things together:
+
+1. When someone is infected, how many others are they expected to infect?
+
+We can calculate $R_0 = \frac{\beta}{\gamma}$, which is called the basic reproduction number (in a susceptible population). 
+
+Interpretation:
+
+- $R_0 > 0$ means the disease can cause an outbreak, which we discussed earlier
+
+- $R_0 < 0$ means an outbreak is not likely
+
+- $R_0 = 2$ for example, means on average, one infected individual infects two other individuals
+
+2. Does infection create partial immunity, and when can someone become reinfected?
+
+This kind of question involves a more complex model than SIR, which assumes a recovered person cannot reenter the susceptible group. If you are interested, you can look into SIRS models.
+
+3.  What is the incubation period?
+
+This question also involves a more complicated model: SEIR (Susceptible - Exposed - Infected - Recovered)
+
+4.  How do vaccinations disrupt the chain of infection?
+
+You can calculate the "critical vaccination threshold" by finding what proportion $p$ of individuals should be vaccinated in the population to prevent disease spread.
+
+\
+\
 
 
 Source: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler

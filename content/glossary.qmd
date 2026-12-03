@@ -5,7 +5,25 @@ format: html
 
 The following are terms and definitions found throughout the tutorial:
 
-- *SIR model*: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process.
+- *SIR model*: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process (differential equations).
+  
+  - *Compartmental model*: A kind of model where subjects or individuals exist in one compartment at a time and move between them by differential equations.
+  
+- *Ordinary Differential Equations (ODEs)*: 
+
+- *Root*: The "start" of an evolutionary tree (or a subset of an evolutionary tree)
+
+- *Branch*: Indicates related species/strains
+
+- *Internal Nodes*: "inferred lineage splitting", they represent common ancestors
+
+- *Sister taxa*: nodes that have a common ancestor that is not shared by other species
+
+- *Terminal Nodes*: these are individual species or strains, represent the most modern species/strain. Also called "tips"
+
+- *Outgroup*: the species/strain that is the most distantly related to the rest of those in the sample. These are necessary to "root" the evolutionary tree
+
+- *Basal Lineage*: this is what you call the branch that leads to the outgroup
 
 
 Imagine there are more important definitions here, this is just an idea of what it will look like
