@@ -15,17 +15,9 @@ text
  
  
 
-![Tree example from my own notes.](figures/updated-tree.jpg){width=70%}
+![Tree example from my own notes.](figures/updated-tree.jpg){width=50%}
 
 
-
-```{r warning = FALSE}
-library(ape)
-
-simpletree <-  read.tree(text = "((A:3,B:3):2,C:5);")
-
-plot(simpletree)
-```
 
 
 
