@@ -32,9 +32,7 @@ Difference equations:
 $$
 \begin{align}
 &\bf(1) \textcolor{#2042c7}{\textbf{ Bucket A }(t+1)} =\textcolor{#2042c7}{\textbf{Bucket A }(t)} \textcolor{gray}{- \textbf{flow A to B }}\\
-
 &\bf(2) \textcolor{#218572}{\textbf{ Bucket B }(t+1)} = \textcolor{#218572}{\textbf{Bucket B }(t)} \textcolor{gray}{+ \textbf{flow A to B}} \textcolor{#db8309}{-\textbf{flow B to C}}\\
-
 &\bf(3) \textcolor{#8cc9f5}{\textbf{ Bucket C } (t+1)} = \textcolor{#8cc9f5}{\textbf{Bucket C }(t)} \textcolor{#db8309}{+\textbf{flow B to C}}
 \end{align}
 $$
@@ -64,13 +62,11 @@ Differential equations:
 
 
 $$
-  \begin{align}
-  &\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
-  
-  &\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
-  
-  &\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
-  \end{align}
+\begin{align}
+&\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
+&\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
+&\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
+\end{align}
 $$
 
 \
@@ -84,11 +80,8 @@ Now, think of these buckets as the compartments in the SIR model. We will introd
 $$
 \begin{align}
 &  (1) \frac {dS}{dt} = -(\text{rate out})S \\
-
 & (2) \frac{dI}{dt} = (\text{rate in})S - (\text{rate out})I \\
-
 & (3) \frac {dR}{dt} = (\text{rate in})I
-
 \end{align}
 $$
 
@@ -97,11 +90,8 @@ Let $\beta = \text{infectiousness}$, $N = \text{population size} = S + I + R$, a
 $$
 \begin{align}
 &  (1) \frac {dS}{dt} = -\beta \frac{I}{N}S \\
-
 & (2) \frac{dI}{dt} = \beta \frac{I}{N}S - \gamma I \\
-
 & (3) \frac {dR}{dt} = \gamma I
-
 \end{align}
 $$
 
@@ -116,11 +106,8 @@ In order for an outbreak to occur, the number of infected individuals must incre
 $$
 \begin{align}
 \beta \frac{I}{N}S - \gamma I & > 0 \\
-
 \beta \frac{I}{N}S & > \gamma I \\
-
 \beta & > \gamma
-
 \end{align}
 $$
 
