@@ -432,13 +432,13 @@ window.Quarto = {
 </p>
 <p>We can turn this idea into some “difference equations” that model how the system works. This is a simple (discrete rather than continuous) way to think about the movement of the population, or drops of water in this case, through the buckets or compartments.</p>
 <p>Difference equations:</p>
-<p>$$ <span class="math display">\[\begin{align}
+<p><span class="math display">\[
+\begin{align}
 &amp;\bf(1) \textcolor{#2042c7}{\textbf{ Bucket A }(t+1)} =\textcolor{#2042c7}{\textbf{Bucket A }(t)} \textcolor{gray}{- \textbf{flow A to B }}\\
-
 &amp;\bf(2) \textcolor{#218572}{\textbf{ Bucket B }(t+1)} = \textcolor{#218572}{\textbf{Bucket B }(t)} \textcolor{gray}{+ \textbf{flow A to B}} \textcolor{#db8309}{-\textbf{flow B to C}}\\
-
 &amp;\bf(3) \textcolor{#8cc9f5}{\textbf{ Bucket C } (t+1)} = \textcolor{#8cc9f5}{\textbf{Bucket C }(t)} \textcolor{#db8309}{+\textbf{flow B to C}}
-\end{align}\]</span> $$</p>
+\end{align}
+\]</span></p>
 <p>Breaking it down:</p>
 <ul>
 <li><p><span class="math inline">\(t\)</span> = starting day</p></li>
@@ -455,13 +455,13 @@ window.Quarto = {
 </p>
 <p>Now we can rewrite this idea into ODEs, meaning we are now calculating the rate of change for each bucket with respect to time.</p>
 <p>Differential equations:</p>
-<p>$$ <span class="math display">\[\begin{align}
-  &amp;\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
-  
-  &amp;\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
-  
-  &amp;\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
-  \end{align}\]</span> $$</p>
+<p><span class="math display">\[
+\begin{align}
+&amp;\bf (1) \color{#2042c7} \frac{dA}{dt} = \color{gray} -a \color{#2042c7}A\\
+&amp;\bf (2) \color{#218572}\frac{dB}{dt} = \color{gray} a \color{#2042c7}A - \color{#db8309} b \color{#218572} B\\
+&amp;\bf (3) \color{#8cc9f5}\frac{dC}{dt} = \color{#db8309} b \color{#218572} B
+\end{align}
+\]</span></p>
 <p><br>
 <br>
 </p>
@@ -469,23 +469,21 @@ window.Quarto = {
 <section id="odes-of-the-sir-model" class="level3">
 <h3 class="anchored" data-anchor-id="odes-of-the-sir-model">ODEs of the SIR model</h3>
 <p>Now, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.</p>
-<p>$$ <span class="math display">\[\begin{align}
+<p><span class="math display">\[
+\begin{align}
 &amp;  (1) \frac {dS}{dt} = -(\text{rate out})S \\
-
 &amp; (2) \frac{dI}{dt} = (\text{rate in})S - (\text{rate out})I \\
-
 &amp; (3) \frac {dR}{dt} = (\text{rate in})I
-
-\end{align}\]</span> $$</p>
+\end{align}
+\]</span></p>
 <p>Let <span class="math inline">\(\beta = \text{infectiousness}\)</span>, <span class="math inline">\(N = \text{population size} = S + I + R\)</span>, and <span class="math inline">\(\gamma = \text{recovery}\)</span>. Additionally, let <span class="math inline">\(-(\text{rate out})S = (\beta * P(\text{contact with infectious person}))S\)</span>, thus <span class="math inline">\((\text{rate in})S = (\beta * P(\text{contact with infectious person}))S\)</span>. Now we write:</p>
-<p>$$ <span class="math display">\[\begin{align}
+<p><span class="math display">\[
+\begin{align}
 &amp;  (1) \frac {dS}{dt} = -\beta \frac{I}{N}S \\
-
 &amp; (2) \frac{dI}{dt} = \beta \frac{I}{N}S - \gamma I \\
-
 &amp; (3) \frac {dR}{dt} = \gamma I
-
-\end{align}\]</span> $$</p>
+\end{align}
+\]</span></p>
 <p>The above represent the final ODEs for our simple SIR model.</p>
 <p><br>
 </p>
@@ -493,14 +491,13 @@ window.Quarto = {
 <section id="will-an-outbreak-happen" class="level3">
 <h3 class="anchored" data-anchor-id="will-an-outbreak-happen">Will an outbreak happen?</h3>
 <p>In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, <span class="math inline">\(\frac{dI}{dt} &gt; 0\)</span> must be true, thus:</p>
-<p>$$ <span class="math display">\[\begin{align}
+<p><span class="math display">\[
+\begin{align}
 \beta \frac{I}{N}S - \gamma I &amp; &gt; 0 \\
-
 \beta \frac{I}{N}S &amp; &gt; \gamma I \\
-
 \beta &amp; &gt; \gamma
-
-\end{align}\]</span> $$</p>
+\end{align}
+\]</span></p>
 <p>Which means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.</p>
 <p><br>
 </p>
