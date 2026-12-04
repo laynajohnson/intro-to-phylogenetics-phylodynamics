@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Evolutionary Trees (phylogenetics) – Phylogenetics and Phylodynamics</title>
+<title>Phylogenetic Trees – Phylogenetics and Phylodynamics</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -262,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../content/evol_trees.html">Evolutionary Trees</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../content/evol_trees.html">Phylogenetic Trees</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -305,7 +305,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../content/evol_trees.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Evolutionary Trees</span></a>
+ <span class="menu-text">Phylogenetic Trees</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -345,6 +345,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#what-is-phylogenetics" id="toc-what-is-phylogenetics" class="nav-link active" data-scroll-target="#what-is-phylogenetics">What is Phylogenetics?</a>
   <ul class="collapse">
   <li><a href="#intro-to-pylogenetic-trees" id="toc-intro-to-pylogenetic-trees" class="nav-link" data-scroll-target="#intro-to-pylogenetic-trees">Intro to Pylogenetic Trees</a></li>
+  <li><a href="#importance" id="toc-importance" class="nav-link" data-scroll-target="#importance">Importance</a></li>
   </ul></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/laynajohnson/intro-to-phylogenetics-phylodynamics/edit/main/content/evol_trees.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/laynajohnson/intro-to-phylogenetics-phylodynamics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
@@ -355,7 +356,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Evolutionary Trees (phylogenetics)</h1>
+<h1 class="title">Phylogenetic Trees</h1>
 </div>
 
 
@@ -374,22 +375,64 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="what-is-phylogenetics" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-phylogenetics">What is Phylogenetics?</h2>
-<p>text</p>
+<p>As mentioned earlier, phylogenetics is the study of evolutionary relationships among pathogens. We can use it to learn about how existing species or pathogen strains are related and how they have evolved over time.</p>
+<p>In this section, we will see an example of a simple tree and briefly define terms to guide understanding before we move into phylodynamics.</p>
+<p><br>
+<br>
+</p>
 <section id="intro-to-pylogenetic-trees" class="level3">
 <h3 class="anchored" data-anchor-id="intro-to-pylogenetic-trees">Intro to Pylogenetic Trees</h3>
-<p>“Phylogenetic trees are the most direct representation of the principle of common ancestry – the very core of evolutionary theory – and thus they must find a more prominent place in the general public’s understanding of evolution”</p>
-<ul>
-<li>Baum et al.</li>
-</ul>
+<dl>
+<dt>“Phylogenetic trees are the most direct representation of the principle of common ancestry – the very core of evolutionary theory – and thus they must find a more prominent place in the general public’s understanding of evolution”</dt>
+<dd>
+<p>Baum et al.</p>
+</dd>
+</dl>
+<p>This quote from the short paper titled “The Tree-Thinking Challenge” emphasizes the importance of understanding how to read phylogenetic trees correctly.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figures/updated-tree.jpg" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>Tree example from my own notes.</figcaption>
+<p><img src="figures/updated-tree.jpg" class="img-fluid figure-img" style="width:70.0%"></p>
+<figcaption>Basic tree example. Adapted from T.Ryan Gregory</figcaption>
 </figure>
 </div>
-<p>Also to be explained:</p>
-<p>Epidemiological Interpretation of Trees: branching patterns, length of branches, how trees reflect things like transmission dynamics and growth rate. Pathogen mutations. Importance of the topic</p>
-<p><em>Understanding Evolutionary Trees, T. Ryan Gregory</em></p>
+<p><br>
+</p>
+<p>Important tree definitions:</p>
+<ul>
+<li><p>Root: the “start” of an evolutionary tree</p></li>
+<li><p>Branch: indicates related species/strain</p></li>
+<li><p>Internal nodes: “inferred lineage splitting”, they represent common ancestors</p></li>
+<li><p>Sister taxa: nodes with a common ancestor not shared by other species</p></li>
+<li><p>Terminal nodes (“tips”): observed taxa in a tree, ex: sampled pathogen sequences</p></li>
+<li><p>Outgroup: species/strain most distantly related to the rest of those in the sample, necessary to “root” the tree</p></li>
+<li><p>Topology: branching structure of a tree, determines evolutionary relationships regardless of particular shape of tree</p></li>
+</ul>
+<p>The length of the branches in a phylogenetic tree may or may not represent time or genetic change. This depends on how the tree is constructed.</p>
+<p><br>
+</p>
+</section>
+<section id="importance" class="level3">
+<h3 class="anchored" data-anchor-id="importance">Importance</h3>
+<p>Phylogenetic trees are more than diagrams of evolutionary history. For infectious diseases, genetic differences among pathogen samples can provide insight into transmission patterns, outbreak origins, geographic spread, and the emergence of new variants. As pathogens accumulate mutations over time, phylogenetic trees allow researchers to reconstruct how different samples are related and investigate the dynamics of disease spread.</p>
+<p><br>
+</p>
+<p>Connecting back to COVID-19 example:</p>
+<ol type="1">
+<li>What are the characteristics of variants such as Omicron?</li>
+</ol>
+<p>Phylogenetic trees allow researchers to identify groups of related viral sequences and classify them into lineages or variants. By examining where a sequence falls on a tree and what mutations distinguish it from other lineages, researchers can characterize emerging variants.</p>
+<ol start="2" type="1">
+<li>How do these mutations come to be and how are they related?</li>
+</ol>
+<p>Phylogenetic trees use genetic differences to reconstruct evolutionary relationships among viral samples. This allows researchers to determine which variants share recent common ancestors and how different lineages diverged from one another.</p>
+<p><br>
+</p>
+<p>While phylogenetic trees reveal evolutionary relationships among pathogen lineages, they do not directly model disease transmission. Phylodynamics combines phylogenetic information with epidemiologic processes to study how pathogen evolution and disease spread influence one another.</p>
+<p><br>
+<br>
+</p>
+<p>Sources: Understanding Evolutionary Trees, T. Ryan Gregory</p>
+<p>The Tree-Thinking Challenge, Baum et al.</p>
 
 
 </section>
