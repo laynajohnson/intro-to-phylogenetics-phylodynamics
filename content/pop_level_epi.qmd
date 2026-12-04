@@ -101,7 +101,7 @@ The above represent the final ODEs for our simple SIR model.
 
 ### Will an outbreak happen?
 
-In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, $\frac{dI}{dt} > 0$ must be true, thus:
+In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, $\frac{dI}{dt} > 0$ must be true:
 
 $$
 \begin{align}
