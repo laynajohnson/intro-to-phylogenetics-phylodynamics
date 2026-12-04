@@ -345,12 +345,6 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../content/mini_analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Mini Analysis</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../content/conclusion.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Conclusion</span></a>
   </div>
@@ -411,17 +405,17 @@ window.Quarto = {
 
 <section id="sir-models" class="level2">
 <h2 class="anchored" data-anchor-id="sir-models">SIR Models</h2>
-<p>The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.</p>
+<p>The primary question we are asking here is this: How does an infectious disease spread in the population? We can represent this process using a mathematical model.</p>
 <p><br>
 </p>
 <p>The main type of model we will focus on is called an <em>SIR model</em>: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.</p>
-<p>Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.</p>
+<p>Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs). Rather than tracking how many individuals are in each compartment day by day, ODEs describe how quickly the population within each compartment is changing at any point in time.</p>
 <p><br>
 <br>
 </p>
 <section id="bucket-example" class="level3">
 <h3 class="anchored" data-anchor-id="bucket-example">Bucket Example</h3>
-<p>We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be <span class="math inline">\(t\)</span> measured in days. The flow describes how water will “flow” from one bucket down to the next.</p>
+<p>We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be <span class="math inline">\(t\)</span> measured in days. The flow describes how water will “flow” from one bucket down to the next. The water never leaves the system, or the overall population will always remain the same.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/buckets-flow.JPG" class="img-fluid figure-img" style="width:50.0%"></p>
@@ -468,7 +462,7 @@ window.Quarto = {
 </section>
 <section id="odes-of-the-sir-model" class="level3">
 <h3 class="anchored" data-anchor-id="odes-of-the-sir-model">ODEs of the SIR model</h3>
-<p>Now, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.</p>
+<p>Now, think of these buckets as the compartments in the SIR model. The total population is assumed to remain constant throughout the model, meaning individuals move between compartments but are not added to or removed from the population. We will introduce a few new variables that create our final ODEs for the model.</p>
 <p><span class="math display">\[
 \begin{align}
 &amp;  (1) \frac {dS}{dt} = -(\text{rate out})S \\
@@ -490,15 +484,19 @@ window.Quarto = {
 </section>
 <section id="will-an-outbreak-happen" class="level3">
 <h3 class="anchored" data-anchor-id="will-an-outbreak-happen">Will an outbreak happen?</h3>
-<p>In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, <span class="math inline">\(\frac{dI}{dt} &gt; 0\)</span> must be true:</p>
+<p>In order for the number of infected individuals to increase, <span class="math inline">\(\frac{dI}{dt} &gt; 0\)</span> must hold true. This implies that:</p>
 <p><span class="math display">\[
 \begin{align}
 \beta \frac{I}{N}S - \gamma I &amp; &gt; 0 \\
 \beta \frac{I}{N}S &amp; &gt; \gamma I \\
-\beta &amp; &gt; \gamma
+\beta \frac{S}{N} &amp; &gt; \gamma
 \end{align}
 \]</span></p>
 <p>Which means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.</p>
+<p>Early in an outbreak, nearly everyone in the population is susceptible (<span class="math inline">\(S \approx N\)</span>), so we can further reduce to</p>
+<p><span class="math display">\[
+\frac{\beta}{\gamma} &gt; 1
+\]</span></p>
 <p><br>
 </p>
 <p>In the motivation section on the home page, we talked a bit about different aspects of understanding COVID-19 with respect to spread in the population. Let’s put some of these things together:</p>
@@ -508,8 +506,8 @@ window.Quarto = {
 <p>We can calculate <span class="math inline">\(R_0 = \frac{\beta}{\gamma}\)</span>, which is called the basic reproduction number (in a susceptible population).</p>
 <p>Interpretation:</p>
 <ul>
-<li><p><span class="math inline">\(R_0 &gt; 0\)</span> means the disease can cause an outbreak, which we discussed earlier</p></li>
-<li><p><span class="math inline">\(R_0 &lt; 0\)</span> means an outbreak is not likely</p></li>
+<li><p><span class="math inline">\(R_0 &gt; 1\)</span> means the disease can cause an outbreak, which we discussed earlier</p></li>
+<li><p><span class="math inline">\(R_0 &lt; 1\)</span> means an outbreak is not likely, or transmission dies out</p></li>
 <li><p><span class="math inline">\(R_0 = 2\)</span> for example, means on average, one infected individual infects two other individuals</p></li>
 </ul>
 <ol start="2" type="1">
@@ -524,6 +522,9 @@ window.Quarto = {
 <li>How do vaccinations disrupt the chain of infection?</li>
 </ol>
 <p>You can calculate the “critical vaccination threshold” by finding what proportion <span class="math inline">\(p\)</span> of individuals should be vaccinated in the population to prevent disease spread.</p>
+<p><br>
+</p>
+<p>Although SIR models do not include genetic information, they provide a framework for understanding how diseases spread through populations. Phylodynamic methods later combine these epidemiologic processes with evolutionary information from pathogen genomes.</p>
 <p><br>
 <br>
 </p>
