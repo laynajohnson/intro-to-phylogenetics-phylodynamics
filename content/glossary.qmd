@@ -15,15 +15,15 @@ The following are terms and definitions found throughout the tutorial:
 
 - *Branch*: Indicates related species/strains
 
-- *Internal Nodes*: "inferred lineage splitting", they represent common ancestors
+- *Internal Nodes*: "Inferred lineage splitting", they represent common ancestors
 
-- *Sister taxa*: nodes that have a common ancestor that is not shared by other species
+- *Sister taxa*: Nodes that have a common ancestor that is not shared by other species
 
-- *Terminal Nodes*: these are individual species or strains, represent the most modern species/strain. Also called "tips"
+- *Terminal Nodes*: These are observed taxa in a tree, like sampled pathogen sequences. Also called "tips"
 
-- *Outgroup*: the species/strain that is the most distantly related to the rest of those in the sample. These are necessary to "root" the evolutionary tree
+- *Outgroup*: The species/strain that is the most distantly related to the rest of those in the sample. These are necessary to "root" the evolutionary tree
 
-- *Basal Lineage*: this is what you call the branch that leads to the outgroup
+- *Topology*: Branching structure of a tree, determines evolutionary relationships regardless of particular shape of tree
 
 
 Imagine there are more important definitions here, this is just an idea of what it will look like

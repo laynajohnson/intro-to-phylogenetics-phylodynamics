@@ -1,28 +1,73 @@
 ---
-title: "Evolutionary Trees (phylogenetics)"
+title: "Phylogenetic Trees"
 format: html
 ---
 
 ## What is Phylogenetics?
 
-text
+As mentioned earlier, phylogenetics is the study of evolutionary relationships among pathogens. We can use it to learn about how existing species or pathogen strains are related and how they have evolved over time.
+
+In this section, we will see an example of a simple tree and briefly define terms to guide understanding before we move into phylodynamics.
+
+\
+\
 
 ### Intro to Pylogenetic Trees
 
 "Phylogenetic trees are the most direct representation of the principle of common ancestry -- the very core of evolutionary theory -- and thus they must find a more prominent place in the general public's understanding of evolution"
 
- - Baum et al.
- 
- 
+: Baum et al.
 
-![Tree example from my own notes.](figures/updated-tree.jpg){width=50%}
+This quote from the short paper titled "The Tree-Thinking Challenge" emphasizes the importance of understanding how to read phylogenetic trees correctly.
 
+![Basic tree example. Adapted from T.Ryan Gregory](figures/updated-tree.jpg){width="70%"}
 
+\
 
+Important tree definitions:
 
+- Root: the "start" of an evolutionary tree
 
-Also to be explained:
+- Branch: indicates related species/strain
 
-Epidemiological Interpretation of Trees: branching patterns, length of branches, how trees reflect things like transmission dynamics and growth rate. Pathogen mutations. Importance of the topic
+- Internal nodes: "inferred lineage splitting", they represent common ancestors
 
-*Understanding Evolutionary Trees, T. Ryan Gregory*
+- Sister taxa: nodes with a common ancestor not shared by other species
+
+- Terminal nodes ("tips"): observed taxa in a tree, ex: sampled pathogen sequences
+
+- Outgroup: species/strain most distantly related to the rest of those in the sample, necessary to "root" the tree
+
+- Topology: branching structure of a tree, determines evolutionary relationships regardless of particular shape of tree
+
+The length of the branches in a phylogenetic tree may or may not represent time or genetic change. This depends on how the tree is constructed.
+
+\
+
+### Importance  
+
+Phylogenetic trees are more than diagrams of evolutionary history. For infectious diseases, genetic differences among pathogen samples can provide insight into transmission patterns, outbreak origins, geographic spread, and the emergence of new variants. As pathogens accumulate mutations over time, phylogenetic trees allow researchers to reconstruct how different samples are related and investigate the dynamics of disease spread.
+
+\
+
+Connecting back to COVID-19 example:
+
+1. What are the characteristics of variants such as Omicron? 
+
+Phylogenetic trees allow researchers to identify groups of related viral sequences and classify them into lineages or variants. By examining where a sequence falls on a tree and what mutations distinguish it from other lineages, researchers can characterize emerging variants.
+
+2. How do these mutations come to be and how are they related?
+
+Phylogenetic trees use genetic differences to reconstruct evolutionary relationships among viral samples. This allows researchers to determine which variants share recent common ancestors and how different lineages diverged from one another.
+
+\
+
+While phylogenetic trees reveal evolutionary relationships among pathogen lineages, they do not directly model disease transmission. Phylodynamics combines phylogenetic information with epidemiologic processes to study how pathogen evolution and disease spread influence one another.
+
+\
+\
+
+Sources: Understanding Evolutionary Trees, T. Ryan Gregory
+
+The Tree-Thinking Challenge, Baum et al.
+

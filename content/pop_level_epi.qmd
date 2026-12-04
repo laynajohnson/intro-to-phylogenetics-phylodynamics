@@ -70,7 +70,6 @@ $$
 $$
 
 \
-\
 
 ### ODEs of the SIR model
 
@@ -155,7 +154,6 @@ Although SIR models do not include genetic information, they provide a framework
 
 \
 \
-
 
 Source: Presentation by Dr.Kirstin Oliveira Roster, adapted from Dr.Stephen Kissler
 
