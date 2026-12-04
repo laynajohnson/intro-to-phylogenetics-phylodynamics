@@ -5,20 +5,20 @@ format: html
 
 ## SIR Models
 
-The primary question we are asking here is this: How does an infectious disease spread in the population? We can translate this process into a mathematical model.
+The primary question we are asking here is this: How does an infectious disease spread in the population? We can represent this process using a mathematical model.
 
 \
 
 The main type of model we will focus on is called an *SIR model*: Susceptible, Infected, Recovered. These are the three compartments that an individual in the population can be in with regards to a specific disease over time. There are other more complicated kinds of models as well such as SIRS (meaning you become susceptible to the disease again after some time), SEIR (additional compartment for exposed), and more. Models can become more complex depending on the specific process of the modeled disease.
 
-Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs), which will be explained in this tutorial.
+Each compartmental model for a disease has some specific mathematical equation behind each movement of individuals in the population across the compartments over time. These equations are called ordinary differential equations (ODEs). Rather than tracking how many individuals are in each compartment day by day, ODEs describe how quickly the population within each compartment is changing at any point in time.
 
 \
 \
 
 ### Bucket Example
 
-We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be $t$ measured in days. The flow describes how water will "flow" from one bucket down to the next.
+We can think about the three compartments of the SIR model as buckets A, B, and C containing drops of water (population). There are faucets that release water to the next bucket down the line. For this example, the time passing will be $t$ measured in days. The flow describes how water will "flow" from one bucket down to the next. The water never leaves the system, or the overall population will always remain the same.
 
 ![Compartmental model bucket example.](figures/buckets-flow.JPG){width=50%}
 
@@ -74,7 +74,7 @@ $$
 
 ### ODEs of the SIR model
 
-Now, think of these buckets as the compartments in the SIR model. We will introduce a few new variables that create our final ODEs for the model.
+Now, think of these buckets as the compartments in the SIR model. The total population is assumed to remain constant throughout the model, meaning individuals move between compartments but are not added to or removed from the population. We will introduce a few new variables that create our final ODEs for the model.
 
 
 $$
@@ -101,17 +101,23 @@ The above represent the final ODEs for our simple SIR model.
 
 ### Will an outbreak happen?
 
-In order for an outbreak to occur, the number of infected individuals must increase over time. Thus, $\frac{dI}{dt} > 0$ must be true:
+In order for the number of infected individuals to increase, $\frac{dI}{dt} > 0$ must hold true. This implies that:
 
 $$
 \begin{align}
 \beta \frac{I}{N}S - \gamma I & > 0 \\
 \beta \frac{I}{N}S & > \gamma I \\
-\beta & > \gamma
+\beta \frac{S}{N} & > \gamma
 \end{align}
 $$
 
 Which means infectiousness must be greater than recovery. This makes sense intuitively, as in order for a disease to spread to new hosts, the current host must be infectious. If they recover quickly, there is less of a chance for the disease to spread as widely. This lowers the chance of an outbreak occurring.
+
+Early in an outbreak, nearly everyone in the population is susceptible ($S \approx N$), so we can further reduce to 
+
+$$
+\frac{\beta}{\gamma} > 1
+$$
 
 
 
@@ -125,9 +131,9 @@ We can calculate $R_0 = \frac{\beta}{\gamma}$, which is called the basic reprodu
 
 Interpretation:
 
-- $R_0 > 0$ means the disease can cause an outbreak, which we discussed earlier
+- $R_0 > 1$ means the disease can cause an outbreak, which we discussed earlier
 
-- $R_0 < 0$ means an outbreak is not likely
+- $R_0 < 1$ means an outbreak is not likely, or transmission dies out
 
 - $R_0 = 2$ for example, means on average, one infected individual infects two other individuals
 
@@ -142,6 +148,10 @@ This question also involves a more complicated model: SEIR (Susceptible - Expose
 4.  How do vaccinations disrupt the chain of infection?
 
 You can calculate the "critical vaccination threshold" by finding what proportion $p$ of individuals should be vaccinated in the population to prevent disease spread.
+
+\
+
+Although SIR models do not include genetic information, they provide a framework for understanding how diseases spread through populations. Phylodynamic methods later combine these epidemiologic processes with evolutionary information from pathogen genomes.
 
 \
 \

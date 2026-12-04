@@ -28,8 +28,6 @@ website:
         text: Evolutionary Trees
       - href: content/phylodynamics.qmd
         text: Phylodynamics
-      - href: content/mini_analysis.qmd
-        text: Mini Analysis
       - href: content/conclusion.qmd
         text: Conclusion
       - href: content/glossary.qmd
