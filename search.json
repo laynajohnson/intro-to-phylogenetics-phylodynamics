@@ -206,7 +206,7 @@
     "href": "content/phylodynamics.html",
     "title": "Phylodynamics",
     "section": "",
-    "text": "text",
+    "text": "Through this tutorial, you have been introduced to two different perspectives for understanding infectious diseases. We used SIR models to describe how disease spreads through populations by tracking transitions between susceptible, infected, and recovered individuals. Phylogenetic trees reconstruct evolutionary relationships among pathogen lineages using genetic sequence data.\nPhylodynamics combines these approaches. By incorporating evolutionary information into epidemiological models, researchers can study how transmission dynamics shape pathogen evolution and how evolutionary processes reflect patterns of disease spread",
     "crumbs": [
       "Phylodynamics"
     ]
@@ -216,7 +216,7 @@
     "href": "content/phylodynamics.html#putting-it-all-together",
     "title": "Phylodynamics",
     "section": "",
-    "text": "text",
+    "text": "Through this tutorial, you have been introduced to two different perspectives for understanding infectious diseases. We used SIR models to describe how disease spreads through populations by tracking transitions between susceptible, infected, and recovered individuals. Phylogenetic trees reconstruct evolutionary relationships among pathogen lineages using genetic sequence data.\nPhylodynamics combines these approaches. By incorporating evolutionary information into epidemiological models, researchers can study how transmission dynamics shape pathogen evolution and how evolutionary processes reflect patterns of disease spread",
     "crumbs": [
       "Phylodynamics"
     ]
@@ -226,7 +226,7 @@
     "href": "content/phylodynamics.html#conclusion",
     "title": "Phylodynamics",
     "section": "Conclusion",
-    "text": "Conclusion\ntext\n\n\n\nSources: Unifying the Epidemiological and Evolutionary Dynamics of Pathogens, Grenfell BT et al.\nEpidemiological inference from pathogen genomes: A review of phylodynamic models and applications, Featherstone et al.",
+    "text": "Conclusion\nUnderstanding infectious disease outbreaks requires both epidemiological and evolutionary perspectives. Epidemiological models help explain how diseases spread through populations, while phylogenetic methods reveal how pathogens evolve and diversify over time. Phylodynamics combines these approaches to provide a more complete understanding of infectious disease dynamics.\nPhylodynamics allows researchers to reconstruct transmission patterns, monitor the emergence of new variants, estimate outbreak dynamics, and improve public health surveillance. As genomic sequencing becomes increasingly accessible, phylodynamic methods will continue to play an important role in understanding and responding to infectious disease outbreaks.\n\n\n\nSources: Unifying the Epidemiological and Evolutionary Dynamics of Pathogens, Grenfell BT et al.\nEpidemiological inference from pathogen genomes: A review of phylodynamic models and applications, Featherstone et al.",
     "crumbs": [
       "Phylodynamics"
     ]
