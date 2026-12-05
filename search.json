@@ -159,10 +159,7 @@
     "href": "content/conclusion.html",
     "title": "Conclusion",
     "section": "",
-    "text": "This section will reiterate the importance of understanding pathogen evolution and population dynamics of a disease in order to understand what phylodynamics/phylogenetics are and why useful to epidemiologists.",
-    "crumbs": [
-      "Conclusion"
-    ]
+    "text": "This section will reiterate the importance of understanding pathogen evolution and population dynamics of a disease in order to understand what phylodynamics/phylogenetics are and why useful to epidemiologists."
   },
   {
     "objectID": "content/glossary.html",
@@ -195,11 +192,41 @@
     ]
   },
   {
+    "objectID": "content/sources.html",
+    "href": "content/sources.html",
+    "title": "Sources",
+    "section": "",
+    "text": "References\n\nBaum, David A., Stacey DeWitt Smith, and Samuel S. S. Donovan. 2005. “The Tree-Thinking Challenge.” Science 310 (5750): 979–80. https://doi.org/10.1126/science.1117727.\n\n\nEMBL-EBI. n.d. What Is Phylogenetics?  Phylogenetics. Accessed December 4, 2026. https://www.ebi.ac.uk/training/online/courses/introduction-to-phylogenetics/what-is-phylogenetics/.\n\n\nFeatherstone, Leo A, Joshua M Zhang, Timothy G Vaughan, and Sebastian Duchene. 2022. “Epidemiological Inference from Pathogen Genomes: A Review of Phylodynamic Models and Applications.” Virus Evolution 8 (1): veac045. https://doi.org/10.1093/ve/veac045.\n\n\nGregory, T. Ryan. 2008. “Understanding Evolutionary Trees.” Evolution: Education and Outreach 1 (2): 121–37. https://doi.org/10.1007/s12052-008-0035-x.\n\n\nGrenfell, Bryan T., Oliver G. Pybus, Julia R. Gog, et al. 2004. “Unifying the Epidemiological and Evolutionary Dynamics of Pathogens.” Science 303 (5656): 327–32. https://doi.org/10.1126/science.1090727.\n\n\nRoster, Kirstin Oliveira. 2020. Introduction to SIR Modeling.",
+    "crumbs": [
+      "Sources"
+    ]
+  },
+  {
     "objectID": "content/phylodynamics.html",
     "href": "content/phylodynamics.html",
     "title": "Phylodynamics",
     "section": "",
-    "text": "Another very rough draft:\nThis section will connect the SIR models and tree shapes into the framework of phylodynamics. Explains how the evolution of a pathogen relates to its transmission\nBasic phylodynamics definition: the interdisciplinary study of how epidemiological, immunological, and evolutionary processes interact to shape the genetic trees (phylogenies) of pathogens over time and space (Wikipedia)\n\nCombines rapid pathogen evolution (mutations happening over days or months) with host population dynamics (spread, immunity, and behavior) (ScienceDirect.com)",
+    "text": "text",
+    "crumbs": [
+      "Phylodynamics"
+    ]
+  },
+  {
+    "objectID": "content/phylodynamics.html#putting-it-all-together",
+    "href": "content/phylodynamics.html#putting-it-all-together",
+    "title": "Phylodynamics",
+    "section": "",
+    "text": "text",
+    "crumbs": [
+      "Phylodynamics"
+    ]
+  },
+  {
+    "objectID": "content/phylodynamics.html#conclusion",
+    "href": "content/phylodynamics.html#conclusion",
+    "title": "Phylodynamics",
+    "section": "Conclusion",
+    "text": "Conclusion\ntext\n\n\n\nSources: Unifying the Epidemiological and Evolutionary Dynamics of Pathogens, Grenfell BT et al.\nEpidemiological inference from pathogen genomes: A review of phylodynamic models and applications, Featherstone et al.",
     "crumbs": [
       "Phylodynamics"
     ]
