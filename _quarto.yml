@@ -1,6 +1,8 @@
 project: 
   type: website
   
+bibliography: references.bib
+  
 website: 
   page-navigation: true #sidebar
   title: "Phylogenetics and Phylodynamics" 
@@ -28,8 +30,6 @@ website:
         text: Phylogenetic Trees
       - href: content/phylodynamics.qmd
         text: Phylodynamics
-      - href: content/conclusion.qmd
-        text: Conclusion
       - href: content/glossary.qmd
         text: Glossary
       - href: content/sources.qmd

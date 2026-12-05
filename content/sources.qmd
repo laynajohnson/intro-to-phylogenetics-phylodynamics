@@ -1,5 +1,8 @@
 ---
-title: "sources"
+title: "Sources"
 format: html
+nocite: |
+  @*
 ---
 
+# References

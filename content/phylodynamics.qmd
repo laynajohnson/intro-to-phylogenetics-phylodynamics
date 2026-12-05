@@ -3,11 +3,20 @@ title: "Phylodynamics"
 format: html
 ---
 
-Another *very* rough draft:
+## Putting it all together
 
-This section will connect the SIR models and tree shapes into the framework of phylodynamics. Explains how the evolution of a pathogen relates to its transmission
+text
 
-Basic phylodynamics definition: the interdisciplinary study of how epidemiological, immunological, and evolutionary processes interact to shape the genetic trees (phylogenies) of pathogens over time and space (Wikipedia)
+\
+\
 
-- Combines rapid pathogen evolution (mutations happening over days or months) with host population dynamics (spread, immunity, and behavior) (ScienceDirect.com)
+## Conclusion
 
+text
+
+\
+\
+
+Sources: Unifying the Epidemiological and Evolutionary Dynamics of Pathogens, Grenfell BT et al.
+
+Epidemiological inference from pathogen genomes: A review of phylodynamic models and applications, Featherstone et al.
