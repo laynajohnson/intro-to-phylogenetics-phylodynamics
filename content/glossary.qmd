@@ -5,24 +5,24 @@ format: html
 
 The following are terms and definitions found throughout the tutorial:
 
-- **SIR model**: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process (differential equations).
+- *SIR model*: A compartmental model that stands for Susceptible, Infected, Recovered. Individuals can move through these different compartments as a disease spreads in the population by some mathematical process (differential equations).
   
-- **Ordinary Differential Equations (ODEs)**: rate of change for each disease state with respect to time
+- *Ordinary Differential Equations (ODEs)*: rate of change for each disease state with respect to time
 
-- **Phylogenetics**: study of evolutionary relationships among pathogens (or other species)
+- *Phylogenetics*: study of evolutionary relationships among pathogens (or other species)
 
-- **Root**: The "start" of an evolutionary tree (or a subset of an evolutionary tree)
+- *Root*: The "start" of an evolutionary tree (or a subset of an evolutionary tree)
 
-- **Branch**: Indicates related species/strains
+- *Branch*: Indicates related species/strains
 
-- **Internal Nodes**: "Inferred lineage splitting", they represent common ancestors
+- *Internal Nodes*: "Inferred lineage splitting", they represent common ancestors
 
-- **Sister taxa**: Nodes that have a common ancestor that is not shared by other species
+- *Sister taxa*: Nodes that have a common ancestor that is not shared by other species
 
-- **Terminal Nodes**: These are observed taxa in a tree, like sampled pathogen sequences. Also called "tips"
+- *Terminal Nodes*: These are observed taxa in a tree, like sampled pathogen sequences. Also called "tips"
 
-- **Outgroup**: The species/strain that is the most distantly related to the rest of those in the sample. These are necessary to "root" the evolutionary tree
+- *Outgroup*: The species/strain that is the most distantly related to the rest of those in the sample. These are necessary to "root" the evolutionary tree
 
-- **Topology**: Branching structure of a tree, determines evolutionary relationships regardless of particular shape of tree
+- *Topology*: Branching structure of a tree, determines evolutionary relationships regardless of particular shape of tree
 
-- **Phylodynamics**: Combines epidemiology and phylogenetics to study how disease transmission and pathogen evolution influence one another
+- *Phylodynamics*: Combines epidemiology and phylogenetics to study how disease transmission and pathogen evolution influence one another
